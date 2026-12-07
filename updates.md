@@ -2,7 +2,7 @@
 
 Repositorio: [neurogabo/gbrain](https://github.com/neurogabo/gbrain). Público; fork. Rama predeterminada: `master`.
 
-**Revisión del 2026-12-06 05:58:25, America/Mexico_City: no hubo actualizaciones**. Cobertura **completa** del intervalo desde 2026-12-05 06:04:27 America/Mexico_City. Se conserva el último resumen sustantivo y sus pendientes. La publicación anterior, que solo modificó updates.md, se excluye como novedad.
+**Revisión del 2026-12-07 11:33:02, America/Mexico_City: no hubo actualizaciones**. Cobertura **completa** del intervalo desde 2026-12-06 05:58:25 America/Mexico_City. Se conserva el último resumen sustantivo y sus pendientes. La publicación anterior, que solo modificó updates.md, se excluye como novedad.
 
 ## Estado actual y punto para retomar
 
@@ -68,7 +68,7 @@ Las afirmaciones externas conservan el alcance y la fecha de su fuente. Esta rev
 
 | Rama | Commit auditado |
 | --- | --- |
-| `master` (predeterminada) | [5a1289938f](https://github.com/neurogabo/gbrain/tree/5a1289938fa75e01ed24d22d4bc5411e22d10a90) |
+| `master` (predeterminada) | [42323412f0](https://github.com/neurogabo/gbrain/tree/42323412f01eadb092ffcc2c56f785f745b53296) |
 
 El commit anterior del informe se incluye como referencia observada, pero no cambia la fecha del último cambio sustantivo. Los resúmenes de ramas conservan su distinción entre trabajo integrado y pendiente.
 
@@ -79,19 +79,19 @@ El commit anterior del informe se incluye como referencia observada, pero no cam
   "schema": "neurogabo-updates/v1",
   "owner": "neurogabo",
   "repo": "gbrain",
-  "reviewed_at": "2026-12-06T11:58:25.944Z",
+  "reviewed_at": "2026-12-07T17:33:02.185Z",
   "timezone": "America/Mexico_City",
   "coverage": "completa",
   "initial": false,
-  "last_complete_review_at": "2026-12-06T11:58:25.944Z",
+  "last_complete_review_at": "2026-12-07T17:33:02.185Z",
   "last_complete_refs": {
-    "master": "5a1289938fa75e01ed24d22d4bc5411e22d10a90"
+    "master": "42323412f01eadb092ffcc2c56f785f745b53296"
   },
   "observed_refs": {
-    "master": "5a1289938fa75e01ed24d22d4bc5411e22d10a90"
+    "master": "42323412f01eadb092ffcc2c56f785f745b53296"
   },
   "default_branch": "master",
-  "audited_default_sha": "5a1289938fa75e01ed24d22d4bc5411e22d10a90",
+  "audited_default_sha": "42323412f01eadb092ffcc2c56f785f745b53296",
   "last_substantive_commit": "9a0bae8d62cdd1e0dd6655e24e082fe6c69c5dac",
   "last_substantive_commit_at": "2026-06-04T06:00:11Z",
   "events": {
@@ -101,9 +101,9 @@ El commit anterior del informe se incluye como referencia observada, pero no cam
     "workflow_runs": []
   },
   "ignore_report_only_commits": true,
-  "interval_from": "2026-12-05T12:04:27.028Z",
+  "interval_from": "2026-12-06T11:58:25.944Z",
   "report_only_commits_excluded": [
-    "5a1289938fa75e01ed24d22d4bc5411e22d10a90"
+    "42323412f01eadb092ffcc2c56f785f745b53296"
   ],
   "completed_prior_partial": true,
   "coverage_scope": "Estado documental, ramas, historial pertinente y eventos de GitHub; sin reproducir experimentos ni validar servicios externos."
